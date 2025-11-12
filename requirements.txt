@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+PyYAML
+apscheduler
+tenacity
+python-dotenv
+psycopg2-binary
+SQLAlchemy
+alembic
